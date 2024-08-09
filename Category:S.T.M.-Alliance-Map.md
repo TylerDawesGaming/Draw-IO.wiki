@@ -1,3 +1,4 @@
 Building The Map:
-* [[S.T.M. Alliance Map - v1.0]]
-* [[S.T.M. Alliance Map - v1.1]]
+* Release: [[S.T.M. Alliance Map - v1.0]]
+* Cameras: [[S.T.M. Alliance Map - v1.1]]
+* Speakers + TVs (Incomplete): [[S.T.M. Alliance Map - v1.2]]
